@@ -3,5 +3,5 @@ gunicorn
 imutils==0.5.4
 Pillow==12.3.0
 numpy
-opencv-python
+opencv-python-headless
 scikit-image
